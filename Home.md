@@ -113,4 +113,4 @@ This will:
 - Use `--translate` with the extractor to immediately translate after extraction
 - Use `--force` with batch translation to reprocess already translated files
 - On Windows, you can use either forward slashes (/) or backslashes (\\) in paths
-- Paths with spaces need to be enclosed in quotes on both operating systems
+- Paths with spaces need to be enclosed in quotes on both operating systems](https://github.com/mikkelrask/subtrans/wiki)
